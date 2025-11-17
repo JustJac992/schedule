@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CC Studio — Daily Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f1724;
+      --card: #1e293b;
+      --accent: #7c3aed;
+      --accent-light: #a78bfa;
+      --text: #e6eef6;
+      --muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+    body { background-color: var(--bg); color: var(--text); padding: 20px; }
+
+    .container { max-width: 900px; margin: auto; }
+    header { text-align: center; margin-bottom: 30px; }
+    header h1 { color: var(--accent); font-size: 32px; margin-bottom: 5px; }
+    header p { color: var(--muted); font-size: 14px; }
+
+    .card { background-color: var(--card); padding: 25px; border-radius: 12px; margin-bottom: 20px; }
+    h2 { color: var(--accent); font-size: 22px; margin-bottom: 15px; }
+    h3 { color: var(--accent-light); font-size: 18px; margin-bottom: 10px; }
+
+    ul { list-style: none; }
+    li { margin-bottom: 8px; display: flex; align-items: center; }
+    li input { margin-right: 12px; accent-color: var(--accent); }
+
+    .time-block { margin-bottom: 20px; }
+
+    .columns { display: flex; flex-wrap: wrap; gap: 20px; }
+    .column { flex: 1; min-width: 250px; }
+
+    footer { text-align: center; color: var(--muted); margin-top: 30px; font-size: 12px; }
+
+    .highlight { color: var(--accent-light); font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📘 CC Studio — Daily Dashboard</h1>
+      <p>Brother: 9AM–5PM | You: Night Shift (4–5 hrs) | Goal: Learn editing, find clients, build brand</p>
+    </header>
+
+    <!-- Brother Schedule -->
+    <div class="card">
+      <h2>🧑‍💻 Brother — Daily Workflow (9AM–5PM)</h2>
+
+      <div class="time-block">
+        <h3>9:00–9:30 AM — Lead Check + Warmup</h3>
+        <ul>
+          <li><input type="checkbox" />Check DM replies</li>
+          <li><input type="checkbox" />Check LinkedIn replies</li>
+          <li><input type="checkbox" />List warm leads</li>
+          <li><input type="checkbox" />Quick inspiration video (5 mins)</li>
+        </ul>
+      </div>
+
+      <div class="time-block">
+        <h3>9:30–11:00 AM — Outreach Block #1</h3>
+        <ul>
+          <li><input type="checkbox" />Instagram (10 DMs)</li>
+          <li><input type="checkbox" />LinkedIn (5 DMs)</li>
+        </ul>
+      </div>
+
+      <div class="time-block">
+        <h3>11:00–12:00 PM — Editing Skill Block #1</h3>
+        <p class="highlight">Daily Focus:</p>
+        <ul>
+          <li>Monday → Color grading</li>
+          <li>Tuesday → Sound design</li>
+          <li>Wednesday → Transitions</li>
+          <li>Thursday → Motion basics</li>
+          <li>Friday → Rebuilding viral edits</li>
+          <li>Saturday → Story pacing</li>
+          <li>Sunday → Creative freedom</li>
+        </ul>
+        <p>Notes: ____________________</p>
+      </div>
+
+      <div class="time-block">
+        <h3>12:00–1:00 PM — Lunch</h3>
+      </div>
+
+      <div class="time-block">
+        <h3>1:00–2:00 PM — Job Applications</h3>
+        <ul>
+          <li><input type="checkbox" />Job #1</li>
+          <li><input type="checkbox" />Job #2</li>
+          <li><input type="checkbox" />Job #3 (optional)</li>
+        </ul>
+      </div>
+
+      <div class="time-block">
+        <h3>2:00–3:30 PM — Outreach Block #2</h3>
+        <ul>
+          <li><input type="checkbox" />Instagram (10 DMs)</li>
+          <li><input type="checkbox" />LinkedIn (5 DMs)</li>
+        </ul>
+      </div>
+
+      <div class="time-block">
+        <h3>3:30–4:15 PM — Editing Skill Block #2</h3>
+        <ul>
+          <li><input type="checkbox" />Rebuild a reel</li>
+          <li><input type="checkbox" />Apply SFX</li>
+          <li><input type="checkbox" />Practice pacing</li>
+          <li><input type="checkbox" />Practice grading</li>
+        </ul>
+        <p>Notes: ____________________</p>
+      </div>
+
+      <div class="time-block">
+        <h3>4:15–5:00 PM — Follow-ups + Daily Report</h3>
+        <ul>
+          <li><input type="checkbox" />Follow-up warm leads</li>
+          <li><input type="checkbox" />List best prospects</li>
+          <li><input type="checkbox" />Update DM numbers</li>
+          <li><input type="checkbox" />Update OnlineJobs sheet</li>
+          <li><input type="checkbox" />Organize files</li>
+          <li><input type="checkbox" />Send daily report</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- You Night Shift -->
+    <div class="card">
+      <h2>🌙 You — Night Shift (4–5 Hours)</h2>
+      <div class="columns">
+        <div class="column">
+          <h3>Hour 1 — Editing Learning</h3>
+          <ul>
+            <li><input type="checkbox" />Color</li>
+            <li><input type="checkbox" />Sound design</li>
+            <li><input type="checkbox" />Transitions</li>
+            <li><input type="checkbox" />Motion</li>
+            <li><input type="checkbox" />Pacing</li>
+            <li><input type="checkbox" />Rebuild a viral edit</li>
+          </ul>
+          <p>Notes: ____________________</p>
+        </div>
+
+        <div class="column">
+          <h3>Hour 2 — Portfolio Design</h3>
+          <ul>
+            <li><input type="checkbox" />Update layout</li>
+            <li><input type="checkbox" />Add sample edits</li>
+            <li><input type="checkbox" />Create thumbnails</li>
+            <li><input type="checkbox" />Organize Drive showcase</li>
+            <li><input type="checkbox" />Improve branding</li>
+          </ul>
+          <p>Notes: ____________________</p>
+        </div>
+      </div>
+
+      <div class="time-block">
+        <h3>Hour 3 — Client Closing & Messaging</h3>
+        <ul>
+          <li><input type="checkbox" />Reply to warm leads</li>
+          <li><input type="checkbox" />Send proposals</li>
+          <li><input type="checkbox" />Ask for references</li>
+          <li><input type="checkbox" />Confirm next steps</li>
+          <li><input type="checkbox" />Close deals with Engine 1</li>
+        </ul>
+        <p>Notes: ____________________</p>
+      </div>
+
+      <div class="time-block">
+        <h3>Hour 4 — Content Creation (Mon & Thu)</h3>
+        <ul>
+          <li><input type="checkbox" />Write script</li>
+          <li><input type="checkbox" />Shoot video</li>
+          <li><input type="checkbox" />Record voice</li>
+          <li><input type="checkbox" />Edit raw files</li>
+          <li><input type="checkbox" />Upload to timeline</li>
+        </ul>
+        <p>Non-Content Days: Optional practice — rebuild sample, try new ideas, chill but improve</p>
+      </div>
+
+      <div class="time-block">
+        <h3>Hour 5 (Optional) — Review Brother's Work</h3>
+        <ul>
+          <li><input type="checkbox" />Check pacing</li>
+          <li><input type="checkbox" />Fix color</li>
+          <li><input type="checkbox" />Add SFX</li>
+          <li><input type="checkbox" />Give feedback</li>
+        </ul>
+        <p>Notes: ____________________</p>
+      </div>
+    </div>
+
+    <footer>CC Studio — Daily Dashboard | Track your tasks and stay productive</footer>
+  </div>
+</body>
+</html>
